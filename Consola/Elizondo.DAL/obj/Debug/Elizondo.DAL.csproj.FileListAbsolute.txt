@@ -1,0 +1,8 @@
+C:\ELIZONDO\Consola\Elizondo.DAL\bin\Debug\Elizondo.DAL.dll
+C:\ELIZONDO\Consola\Elizondo.DAL\bin\Debug\Elizondo.DAL.pdb
+C:\ELIZONDO\Consola\Elizondo.DAL\obj\Debug\Elizondo.DAL.dll
+C:\ELIZONDO\Consola\Elizondo.DAL\obj\Debug\Elizondo.DAL.pdb
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Elizondo.DAL\bin\Debug\Elizondo.DAL.dll
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Elizondo.DAL\bin\Debug\Elizondo.DAL.pdb
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Elizondo.DAL\obj\Debug\Elizondo.DAL.dll
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Elizondo.DAL\obj\Debug\Elizondo.DAL.pdb

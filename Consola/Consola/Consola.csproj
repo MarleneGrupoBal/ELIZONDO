@@ -1,0 +1,251 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{157EA8E4-25A5-493F-AEF4-5D0EBE7ED5F0}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Consola</RootNamespace>
+    <AssemblyName>Consola</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>favicon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmABCACMs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmABCACMs.Designer.cs">
+      <DependentUpon>frmABCACMs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmABCEmpaques.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmABCEmpaques.Designer.cs">
+      <DependentUpon>frmABCEmpaques.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmABCEmpaquesSubproductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmABCEmpaquesSubproductos.Designer.cs">
+      <DependentUpon>frmABCEmpaquesSubproductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmABCFrecuenciasMicroingrediente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmABCFrecuenciasMicroingrediente.Designer.cs">
+      <DependentUpon>frmABCFrecuenciasMicroingrediente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmABCItems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmABCItems.Designer.cs">
+      <DependentUpon>frmABCItems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmABCMicroingredientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmABCMicroingredientes.Designer.cs">
+      <DependentUpon>frmABCMicroingredientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmABCSubproductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmABCSubproductos.Designer.cs">
+      <DependentUpon>frmABCSubproductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAgregarDesviadoresProducto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAgregarDesviadoresProducto.Designer.cs">
+      <DependentUpon>frmAgregarDesviadoresProducto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAgregarMicroingredientesProducto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAgregarMicroingredientesProducto.Designer.cs">
+      <DependentUpon>frmAgregarMicroingredientesProducto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAMACMsItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAMACMsItem.Designer.cs">
+      <DependentUpon>frmAMACMsItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAMProductosItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAMProductosItem.Designer.cs">
+      <DependentUpon>frmAMProductosItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmConsola.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmConsola.Designer.cs">
+      <DependentUpon>frmConsola.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSplash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSplash.Designer.cs">
+      <DependentUpon>frmSplash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmABCProductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmABCProductos.Designer.cs">
+      <DependentUpon>frmABCProductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Globals.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmABCACMs.resx">
+      <DependentUpon>frmABCACMs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmABCEmpaques.resx">
+      <DependentUpon>frmABCEmpaques.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmABCEmpaquesSubproductos.resx">
+      <DependentUpon>frmABCEmpaquesSubproductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmABCFrecuenciasMicroingrediente.resx">
+      <DependentUpon>frmABCFrecuenciasMicroingrediente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmABCItems.resx">
+      <DependentUpon>frmABCItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmABCMicroingredientes.resx">
+      <DependentUpon>frmABCMicroingredientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmABCSubproductos.resx">
+      <DependentUpon>frmABCSubproductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAgregarDesviadoresProducto.resx">
+      <DependentUpon>frmAgregarDesviadoresProducto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAgregarMicroingredientesProducto.resx">
+      <DependentUpon>frmAgregarMicroingredientesProducto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAMACMsItem.resx">
+      <DependentUpon>frmAMACMsItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAMProductosItem.resx">
+      <DependentUpon>frmAMProductosItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmConsola.resx">
+      <DependentUpon>frmConsola.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmABCProductos.resx">
+      <DependentUpon>frmABCProductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSplash.resx">
+      <DependentUpon>frmSplash.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GForm.resx">
+      <DependentUpon>GForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ASTEC_PHOTO.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Elizondo.DAL\Elizondo.DAL.csproj">
+      <Project>{2ef2e2f7-6598-4b8d-8067-c0b784196b03}</Project>
+      <Name>Elizondo.DAL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow-collapse-vertical-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\expand-lines-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Button-Close-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Button-Delete-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Button-edit-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Button-Add-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HarinasElizondo.jpg" />
+    <None Include="Resources\Elizondo.ico" />
+    <Content Include="favicon.ico" />
+    <Content Include="Icono Empaque Harina Elizondo.ico" />
+    <Content Include="Resources\Guardar.png" />
+    <None Include="Resources\Save-icon.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

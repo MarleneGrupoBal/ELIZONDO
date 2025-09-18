@@ -1,0 +1,12 @@
+C:\Users\Angel\AppData\Local\Temporary Projects\EncriptaDesencriptaCadena\bin\Debug\EncriptaDesencriptaCadena.exe.config
+C:\Users\Angel\AppData\Local\Temporary Projects\EncriptaDesencriptaCadena\obj\Debug\EncriptaDesencriptaCadena.EncriptaDesencripta.resources
+C:\Users\Angel\AppData\Local\Temporary Projects\EncriptaDesencriptaCadena\obj\Debug\EncriptaDesencriptaCadena.Properties.Resources.resources
+C:\Users\Angel\AppData\Local\Temporary Projects\EncriptaDesencriptaCadena\obj\Debug\EncriptaDesencriptaCadena.csproj.GenerateResource.Cache
+C:\Users\Angel\AppData\Local\Temporary Projects\EncriptaDesencriptaCadena\bin\Debug\EncriptaDesencriptaCadena.exe
+C:\Users\Angel\AppData\Local\Temporary Projects\EncriptaDesencriptaCadena\bin\Debug\EncriptaDesencriptaCadena.pdb
+C:\Users\Angel\AppData\Local\Temporary Projects\EncriptaDesencriptaCadena\obj\Debug\EncriptaDesencriptaCadena.exe
+C:\Users\Angel\AppData\Local\Temporary Projects\EncriptaDesencriptaCadena\obj\Debug\EncriptaDesencriptaCadena.pdb
+C:\Users\Angel\AppData\Local\Temporary Projects\EncriptaDesencriptaCadena\obj\Debug\EncriptaDesencriptaCadena.csprojResolveAssemblyReference.cache
+C:\ELIZONDO\EncriptaDesencriptaCadena\EncriptaDesencriptaCadena\bin\Debug\EncriptaDesencriptaCadena.exe.config
+C:\ELIZONDO\EncriptaDesencriptaCadena\EncriptaDesencriptaCadena\obj\Debug\EncriptaDesencriptaCadena.exe
+C:\ELIZONDO\EncriptaDesencriptaCadena\EncriptaDesencriptaCadena\obj\Debug\EncriptaDesencriptaCadena.pdb

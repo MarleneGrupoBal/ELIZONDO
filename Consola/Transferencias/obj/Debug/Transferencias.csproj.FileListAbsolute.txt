@@ -1,0 +1,26 @@
+C:\ELIZONDO\Consola\Transferencias\bin\Debug\Transferencias.exe.config
+C:\ELIZONDO\Consola\Transferencias\obj\Debug\Transferencias.frmTareas.resources
+C:\ELIZONDO\Consola\Transferencias\obj\Debug\Transferencias.GForm.resources
+C:\ELIZONDO\Consola\Transferencias\obj\Debug\Transferencias.Properties.Resources.resources
+C:\ELIZONDO\Consola\Transferencias\obj\Debug\Transferencias.csproj.GenerateResource.Cache
+C:\ELIZONDO\Consola\Transferencias\bin\Debug\Transferencias.exe
+C:\ELIZONDO\Consola\Transferencias\bin\Debug\Transferencias.pdb
+C:\ELIZONDO\Consola\Transferencias\obj\Debug\Transferencias.exe
+C:\ELIZONDO\Consola\Transferencias\obj\Debug\Transferencias.pdb
+C:\ELIZONDO\Consola\Transferencias\bin\Debug\Elizondo.DAL.dll
+C:\ELIZONDO\Consola\Transferencias\bin\Debug\Elizondo.DAL.pdb
+C:\ELIZONDO\Consola\Transferencias\obj\Debug\Transferencias.csprojResolveAssemblyReference.cache
+C:\ELIZONDO\Consola\Transferencias\obj\Debug\Transferencias.frmTareasTransferencias.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\bin\Debug\Transferencias.exe.config
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\obj\Debug\Transferencias.exe
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\obj\Debug\Transferencias.pdb
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\bin\Debug\Transferencias.exe
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\bin\Debug\Transferencias.pdb
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\bin\Debug\Elizondo.DAL.dll
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\bin\Debug\Elizondo.DAL.pdb
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\obj\Debug\Transferencias.csprojResolveAssemblyReference.cache
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\obj\Debug\Transferencias.frmTareas.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\obj\Debug\Transferencias.frmTareasTransferencias.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\obj\Debug\Transferencias.GForm.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\obj\Debug\Transferencias.Properties.Resources.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Transferencias\obj\Debug\Transferencias.csproj.GenerateResource.Cache

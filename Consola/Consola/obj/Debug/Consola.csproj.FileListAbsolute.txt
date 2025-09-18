@@ -1,0 +1,51 @@
+C:\Users\Angel\AppData\Local\Temporary Projects\Consola\bin\Debug\Consola.exe.config
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.csprojResolveAssemblyReference.cache
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmConsola.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmABCProductos.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmSplash.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.Properties.Resources.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.csproj.GenerateResource.Cache
+C:\ELIZONDO\Consola\Consola\bin\Debug\Consola.exe.config
+C:\ELIZONDO\Consola\Consola\bin\Debug\Consola.exe
+C:\ELIZONDO\Consola\Consola\bin\Debug\Consola.pdb
+C:\ELIZONDO\Consola\Consola\bin\Debug\Elizondo.DAL.dll
+C:\ELIZONDO\Consola\Consola\bin\Debug\Elizondo.DAL.pdb
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.exe
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.pdb
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmAgregarMicroingredientesProducto.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmAgregarDesviadoresProducto.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmABCMicroingredientes.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmABCFrecuenciasMicroingrediente.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmABCSubproductos.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmABCItems.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmABCACMs.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmABCEmpaques.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmABCEmpaquesSubproductos.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmAMACMsItem.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.frmAMProductosItem.resources
+C:\ELIZONDO\Consola\Consola\obj\Debug\Consola.GForm.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\bin\Debug\Consola.exe.config
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\bin\Debug\Consola.exe
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\bin\Debug\Consola.pdb
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\bin\Debug\Elizondo.DAL.dll
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\bin\Debug\Elizondo.DAL.pdb
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.csprojResolveAssemblyReference.cache
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmABCACMs.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmABCEmpaques.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmABCEmpaquesSubproductos.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmABCFrecuenciasMicroingrediente.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmABCItems.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmABCMicroingredientes.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmABCSubproductos.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmAgregarDesviadoresProducto.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmAgregarMicroingredientesProducto.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmAMACMsItem.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmAMProductosItem.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmConsola.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmABCProductos.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.frmSplash.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.GForm.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.Properties.Resources.resources
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.csproj.GenerateResource.Cache
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.exe
+C:\ELIZONDO VS 25 Agosto 2025\Consola\Consola\obj\Debug\Consola.pdb

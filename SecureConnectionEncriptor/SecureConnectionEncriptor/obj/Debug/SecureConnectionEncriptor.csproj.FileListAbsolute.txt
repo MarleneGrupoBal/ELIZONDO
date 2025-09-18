@@ -1,0 +1,11 @@
+C:\Users\Angel\AppData\Local\Temporary Projects\SecureConnectionEncriptor\bin\Debug\SecureConnectionEncriptor.exe.config
+C:\Users\Angel\AppData\Local\Temporary Projects\SecureConnectionEncriptor\bin\Debug\SecureConnectionEncriptor.exe
+C:\Users\Angel\AppData\Local\Temporary Projects\SecureConnectionEncriptor\bin\Debug\SecureConnectionEncriptor.pdb
+C:\Users\Angel\AppData\Local\Temporary Projects\SecureConnectionEncriptor\obj\Debug\SecureConnectionEncriptor.Properties.Resources.resources
+C:\Users\Angel\AppData\Local\Temporary Projects\SecureConnectionEncriptor\obj\Debug\SecureConnectionEncriptor.csproj.GenerateResource.Cache
+C:\Users\Angel\AppData\Local\Temporary Projects\SecureConnectionEncriptor\obj\Debug\SecureConnectionEncriptor.exe
+C:\Users\Angel\AppData\Local\Temporary Projects\SecureConnectionEncriptor\obj\Debug\SecureConnectionEncriptor.pdb
+C:\Users\Angel\AppData\Local\Temporary Projects\SecureConnectionEncriptor\obj\Debug\SecureConnectionEncriptor.Seguridad.resources
+C:\ELIZONDO\SecureConnectionEncriptor\SecureConnectionEncriptor\bin\Debug\SecureConnectionEncriptor.exe.config
+C:\ELIZONDO\SecureConnectionEncriptor\SecureConnectionEncriptor\obj\Debug\SecureConnectionEncriptor.exe
+C:\ELIZONDO\SecureConnectionEncriptor\SecureConnectionEncriptor\obj\Debug\SecureConnectionEncriptor.pdb
